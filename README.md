@@ -6,6 +6,12 @@ It focuses on analyzing **sales performance, profitability, and customer trends*
 
 ---
 
+## 🎯 Problem Statement
+Businesses often struggle to identify profit-driving products and loss-making segments.  
+This project aims to analyze sales and profitability data to uncover key trends and support better decision-making.
+
+---
+
 ## 🖼️ Dashboard Preview
 
 ### 🔹 Overview Dashboard
@@ -48,13 +54,20 @@ It focuses on analyzing **sales performance, profitability, and customer trends*
 
 ---
 
+## 🔍 Key Learnings
+- Built interactive dashboards using Power BI  
+- Applied data cleaning and transformation techniques  
+- Used conditional formatting to highlight insights  
+- Developed business understanding through data analysis  
+
+---
+
 ## 🛠 Tools & Skills Used
 - Power BI  
 - Data Cleaning & Transformation  
 - Data Visualization
 - DAX Measures  
-- Business Analysis
-  
+- Business Analysis  
 
 ---
 
@@ -62,6 +75,7 @@ It focuses on analyzing **sales performance, profitability, and customer trends*
 - `overview.png` → Overview dashboard screenshot  
 - `Profit analysis.png` → Profit analysis dashboard screenshot  
 - `.pbix file` → Power BI project file  
+- `.xlsx file` → Dataset used for analysis  
 
 ---
 
@@ -78,6 +92,11 @@ This dashboard helps in:
 - Identifying profit-driving categories  
 - Detecting loss-making products  
 - Supporting data-driven decision-making  
+
+---
+
+## 💬 Interview Explanation
+This project demonstrates my ability to analyze business data, identify key insights, and present them through interactive dashboards to support data-driven decision-making.
 
 ---
 
